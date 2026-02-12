@@ -1,0 +1,9 @@
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+    cout << "My Name is Joe Billy, I live at 674 Main street in Potato town, Illinois Zip code 123456, my telephone number is 123-456-789, and my major is Underwater Mopping.";
+    return 0;
+}
